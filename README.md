@@ -1,14 +1,7 @@
-\# Plant Recognition Russia
+# Plant Recognition Russia
 
+YOLOv8-based model for Russian plant species.
 
-
-Нейросеть для определения видов растений России.
-
-
-
-\## Установка
-
+## Install
 ```bash
-
 pip install -r requirements.txt
-

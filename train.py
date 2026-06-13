@@ -1,18 +1,20 @@
 from ultralytics import YOLO
+import yaml
 
-def start_training():
-    model = YOLO('yolov8s.pt')
+def main():
+    with open("config.yaml", "r") as f:
+        cfg = yaml.safe_load(f)
+
+    model = YOLO("yolov8m.pt")
     model.train(
-        data='plants.yaml',
-        epochs=120,
-        imgsz=640,
-        batch=6,
-        device='cpu',
-        patience=20,
-        project='models/plants',
-        name='experiment_1'
+        data="dataset.yaml",
+        epochs=cfg["epochs"],
+        batch=cfg["batch"],
+        imgsz=cfg["imgsz"],
+        device="cpu",
+        project="models",
+        name="plant_vlad"
     )
-    print("Training completed!")
 
-if __name__ == '__main__':
-    start_training()
+if __name__ == "__main__":
+    main()

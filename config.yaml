@@ -1,0 +1,3 @@
+epochs: 120
+batch: 6
+imgsz: 640

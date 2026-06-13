@@ -1,10 +1,10 @@
 task: detect
 mode: train
-model: yolov8s.pt
-data: plants.yaml
+model: yolov8m.pt
+data: dataset.yaml
 epochs: 120
 time: null
-patience: 20
+patience: 100
 batch: 6
 imgsz: 640
 save: true
@@ -12,8 +12,8 @@ save_period: -1
 cache: false
 device: cpu
 workers: 8
-project: models/plants
-name: experiment_1
+project: models
+name: plant_vlad
 exist_ok: false
 pretrained: true
 optimizer: auto
@@ -107,4 +107,4 @@ auto_augment: randaugment
 erasing: 0.4
 cfg: null
 tracker: botsort.yaml
-save_dir: C:\Users\Михаил\Desktop\plant_final\runs\detect\models\plants\experiment_1
+save_dir: C:\Users\Михаил\Desktop\plant_vlad_update\runs\detect\models\plant_vlad
